@@ -1,4 +1,6 @@
 # chatbot-webapp-using-Ollama
+
+**What it does:** Full-stack Next.js chat UI backed by a locally hosted Llama 3.1 model served through Ollama.
 A web-based chatbot UI with real-time messaging, session management, and extensible integration points for LLM backends.
 
 Modern marketing site with a floating AI chat widget powered by Next.js App Router, Tailwind CSS, and a local Ollama Llama model.
